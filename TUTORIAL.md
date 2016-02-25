@@ -7,7 +7,7 @@ But it needs a ini-file in which is described the interface you want to create.
 
 You have to define the maximum of RAM which can be used to load and use your gui.   
 To do so, if it doesn't exist already, create a file 'configuration.ini' in the same directory of the executable you will launch later.    
-Then, on the first line of this file, write: `max_ram=x`, x being the quantity in bytes you want to allow for your programm.    
+Then, on the first line of this file, write: `max_ram=x`, x being the quantity in bytes you want to allow for your program.    
 For exemple, if you want to use 10Mo, just write `max_ram=10000`
 
 #### SECOND STEP: CREATE YOUR .INI FILE
@@ -37,7 +37,7 @@ With the library comes a 'font.png' (you can find it in the 'Code' part of this 
 `font=path`
 
 Here's some examples:    
-* If your image is in the same directory as your programm: `font=font.png`
+* If your image is in the same directory as your program: `font=font.png`
 * If you have a tree like that:    
 ./ressources/font.png    
 ./tekgui    
@@ -82,4 +82,4 @@ This github also contains the headers you will need in the directory named 'incl
     
     
      
->Note: Actually, there's all you need on this github to launch a functionnal programm. :)
+>Note: Actually, there's all you need on this github to launch a functionnal program. :)
