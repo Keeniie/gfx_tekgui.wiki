@@ -35,7 +35,7 @@ Then, edit it.
 #### THIRD STEP: CONFIGURE YOUR GUI
 
 The first thing to add, at the top of the file, is the relative path to the image you will use to display text.    
-With the library comes a 'font.png' (you can find it in the 'Code' part of this github). You can use it freely.    
+With the library comes a 'font.png' (you can find it in the 'Code' part of this GitHub). You can use it freely.    
 `font=path`
 
 Here's some examples:    
@@ -74,14 +74,14 @@ Action="action_exit"
 ###### Main
 
 You will need a 'main' to do so.    
-There's an example on the github.    
+There's an example on the GitHub.  
 The functions which are written are **compulsory** if you want your program to be functionnal.
 
 ###### Makefile
 
-If you don't want to bother, just take the Makefile existing on this github.    
+If you don't want to bother, just take the Makefile existing on this GitHub.    
 It works.    
-This github also contains the headers you will need in the directory named 'include'.    
+This GitHub also contains the headers you will need in the directory named 'include'.    
 
 #### FIFTH STEP: LAUNCH YOUR PROGRAM
 
@@ -89,4 +89,4 @@ This github also contains the headers you will need in the directory named 'incl
     
     
      
-> Note: Actually, there's all you need on this github to launch a functionnal program. :)
+> Note: Actually, there's all you need on this GitHub to launch a functionnal program. :)
