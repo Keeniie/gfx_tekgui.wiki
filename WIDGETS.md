@@ -4,7 +4,7 @@ There are several widgets which can be used in this library.
 
 They are divided in "Types" which share common properties (like size, position, etc ...).    
 But each type also has its own specifications.    
-Be careful and do **not** forget one of those properties (common and types-related) or it will **not** work.
+>Be careful and do **not** forget one of those properties (common and types-related) or it will **not** work.
 
 #### TYPES
 
@@ -22,7 +22,7 @@ There are three types: Window, Button and Checkbox.
 | BG_color | if you have picked "Color": it's the color in hexadecimal-format. (exemple: white is FFFFFF). |
 | Color | it's the color (in hexadecimal-format) of the content. |
 
-/!\ Be careful: Colors must be written in uppercase. You can use <http://www.yellowpipe.com/yis/tools/hex-to-rgb/color-converter.php> to find the hexadecimal-format of the color you want.
+>Be careful: Colors must be written in uppercase. You can use <http://www.yellowpipe.com/yis/tools/hex-to-rgb/color-converter.php> to find the hexadecimal-format of the color you want.
 
 #### WINDOW PROPERTIES
 
