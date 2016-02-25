@@ -23,7 +23,7 @@ There are four types: Window, Button, Checkbox and Textbox.
 | BG_color | if you have picked "Color": it's the color in hexadecimal-format. (exemple: white is FFFFFF). |
 | Color | it's the color (in hexadecimal-format) of the content. |
 
->Be careful: Colors must be written in uppercase. You can use <http://www.yellowpipe.com/yis/tools/hex-to-rgb/color-converter.php> to find the hexadecimal-format of the color you want.
+>Be careful: Colors must be written in uppercase. You can use [this](http://www.yellowpipe.com/yis/tools/hex-to-rgb/color-converter.php) to find the hexadecimal-format of the color you want.
 
 #### WINDOW PROPERTIES
 
