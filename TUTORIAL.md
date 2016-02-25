@@ -90,3 +90,9 @@ Here's an exemple:
 
 ###### Makefile
 
+If you don't want to bother, just take the Makefile existing on this github.    
+It works.
+
+#### FIFTH STEP: LAUNCH YOUR PROGRAM
+
+`./tekgui gui.ini`
