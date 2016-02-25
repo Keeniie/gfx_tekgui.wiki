@@ -16,6 +16,7 @@ An .ini file is divided in scopes, which contain fields, which contain datas sep
 
 Here's an exemple:
 
+```
 [scope1]    
 field1=data1,data2,data3    
 field2=data1    
@@ -23,6 +24,7 @@ field2=data1
 [scope2]    
 field1=data1,data2    
 field2=data1,data2,data3
+```
 
 You can obviously give the name you want to each scope and field, as long as you respect the syntax.    
 Scopes are written between '[ ]' and fields are written before a '='.
@@ -38,10 +40,12 @@ With the library comes a 'font.png' (you can find it in the 'Code' part of this 
 
 Here's some examples:    
 * If your image is in the same directory as your program: `font=font.png`
-* If you have a tree like that:    
+* If you have a tree like that:
+```
 ./ressources/font.png    
 ./tekgui    
-./gui.ini    
+./gui.ini
+```
 Write `font=../ressources/font.png`
 
 >If you haven't done it yet, please, refer to the "WIDGETS" page. It explains everything you have to know about the widgets you can create.
@@ -52,7 +56,9 @@ For exemple, if you create 'Window' and 'Button', 'Button' will be displayed **a
 ###### Create a widget
 
 Here's a basic example for a button:    
->[BoutonExit]    
+
+```
+[BoutonExit]    
 Type=Button    
 Size=150,75    
 Position=425,350    
@@ -61,6 +67,7 @@ BG_type=Color
 BG_color=444444    
 Color=00FFFF    
 Action="action_exit" 
+```
 
 #### FOURTH STEP: CREATE YOUR PROGRAM
 
@@ -82,4 +89,4 @@ This github also contains the headers you will need in the directory named 'incl
     
     
      
->Note: Actually, there's all you need on this github to launch a functionnal program. :)
+> Note: Actually, there's all you need on this github to launch a functionnal program. :)
