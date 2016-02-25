@@ -86,7 +86,7 @@ This github also contains the headers you will need in the directory named 'incl
 #### FIFTH STEP: LAUNCH YOUR PROGRAM
 
 `./tekgui gui.ini`    
-
-
-
+    
+    
+     
 >Note: Actually, there's all you need on this github to launch a functionnal programm. :)
