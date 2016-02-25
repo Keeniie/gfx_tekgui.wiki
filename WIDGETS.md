@@ -40,6 +40,6 @@ There are three types: Window, Button and Checkbox.
 
 | Property | Description |
 | -------- | ----------- |
-| Label | it's the text you want to displayed next to the checkbox. |
+| Label | it's the text you want to display next to the checkbox. |
 | Frame_color | it's the color (in hexadecimal-format) of the frame. |
 | Cross_color | it's the color (in hexadecimal-format) of the cross when you check the box. |
