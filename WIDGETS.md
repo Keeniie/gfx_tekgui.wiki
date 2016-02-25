@@ -2,7 +2,8 @@
 
 There are several widgets which can be used in this library.
 
-They are divided in "Types" which share common properties (like size, position, etc ...).
+They are divided in "Types" which share common properties (like size, position, etc ...).    
+But each type also has its own specifications.
 
 #### TYPES
 
