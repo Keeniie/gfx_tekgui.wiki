@@ -14,11 +14,13 @@ There are three types: Window, Button and Checkbox.
 | -------- | ----------- |
 | Size | it takes width and height. |
 | Position | it takes x and y of the top left corner. |
-| Content | it's the text you want to display. |
+| Content | it's the text you want to display. (Note that Checkbox **doesn't** have a "Content" field). |
 | BG_type | it can be either "Color" or "Image". |
 | BG_image | if you have picked "Image": it's the address of the image you want to load (cannot be an URL). |
 | BG_color | if you have picked "Color": it's the color in hexadecimal-format. (exemple: white is FFFFFF). |
-| Color | it's the color (in hexadecimal-format) of the text displayed. |
+| Color | it's the color (in hexadecimal-format) of the content. |
+
+/!\ Be careful: Colors must be written in uppercase. You can use <http://www.yellowpipe.com/yis/tools/hex-to-rgb/color-converter.php> to find the hexadecimal-format of the color you want.
 
 #### WINDOW PROPERTIES
 
@@ -33,3 +35,11 @@ There are three types: Window, Button and Checkbox.
 | -------- | ----------- |
 | Action | it's the name of the action you want to execute if the button is pressed. The action must exist in the library, or it will result in an error and the loading of the gui won't be completed. |
 | List of actions | Here's the list of available actions : "action_exit", "action_stay". |
+
+#### CHECKBOX PROPERTIES
+
+| Property | Description |
+| -------- | ----------- |
+| Label | it's the text you want to displayed next to the checkbox. |
+| Frame_color | it's the color (in hexadecimal-format) of the frame. |
+| Cross_color | it's the color (in hexadecimal-format) of the cross when you check the box. |
