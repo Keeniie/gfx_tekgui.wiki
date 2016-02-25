@@ -14,11 +14,15 @@ For exemple, if you want to use 10Mo, just write `max_ram=10000`
 
 An .ini file is divided in scopes, which contain fields, which contain datas separated by ',' (comma).
 
-Here's an exemple:    
-[scope]    
+Here's an exemple:
+
+[scope1]    
 field1=data1,data2,data3    
 field2=data1    
-field3=data1,data2    
+
+[scope2]    
+field1=data1,data2    
+field2=data1,data2,data3
 
 You can obviously give the name you want to each scope and field, as long as you respect the syntax.    
 Scopes are written between '[ ]' and fields are written before a '='.
@@ -32,3 +36,41 @@ Then, edit it.
 
 You can define as many widgets as you want in this file. Just be careful: they are displayed in the reversed ASCII order so, depending on their names (the scope name), some widgets can be displayed before some others, causing them to be invisible.    
 For exemple, if you create 'Window' and 'Button', 'Button' will be displayed **above** 'Window'. But if you create 'Window' and 'button', 'button' will be displayed **below** 'Window'.
+
+###### Create a widget
+
+Here's a basic example for a button:    
+>[BoutonExit]    
+Type=Button    
+Size=150,75    
+Position=425,350    
+Content=Exit    
+BG_type=Color    
+BG_color=444444    
+Color=00FFFF    
+Action="action_exit" 
+
+#### FOURTH STEP: CREATE YOUR PROGRAMM
+
+You will need a 'main' to do so.    
+Here's an exemple:
+
+    int		main(int ac, char **av)
+    {
+      t_data	my_data;
+    
+      if (ac == 2)
+        {
+          if (create_environnment(&my_data, av[1]))
+        	return (0);
+          bunny_set_key_response(&key_listener);
+          bunny_set_click_response(&click_listener);
+          bunny_set_loop_main_function(&main_loop);
+          bunny_loop(my_data.win, 60, &my_data);
+          free_environnment(&my_data);
+        }
+      else
+        my_putstr("Usage: ./tekgui <file.ini>\n");
+      return (0);
+    }
+
