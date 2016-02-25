@@ -68,14 +68,7 @@ Action="action_exit"
 
 You will need a 'main' to do so.    
 There's an example on the github.    
-But if you want to write yours, you will **need** those functions:    
-- int create_environnment(t_data *, char *ini_file);    
-- t_bunny_response bunny_set_click_response(t_bunny_click click);    
-- void bunny_set_loop_main_function(t_bunny_loop loop);    
-- t_bunny_response bunny_loop(t_bunny_window *win, uint8_t freq, void *data);    
-- void free_environnment(t_data *);    
-The function void bunny_set_key_response(t_bunny_key key) is here to allow you to quit the programm by pressing the escape key.    
-For more informations, feel free to read the doc about the liblapin here: <https://intra.epitech.eu/e-learning/#!/semester-1/B1-Infographie/cours-LibLapin-&-Documentation/Manuel> .
+The functions which are written are **compulsory** if you want your program to be functionnal.
 
 ###### Makefile
 
