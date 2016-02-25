@@ -32,6 +32,18 @@ Then, edit it.
 
 #### THIRD STEP: CONFIGURE YOUR GUI
 
+The first thing to add, at the top of the file, is the relative path to the image you will use to display text.    
+With the library comes a 'font.png'. You can use it freely.    
+`font=path`
+
+Here's some examples:    
+* If your image is in the same directory as your programm: `font=font.png`
+* If you have a tree like that:    
+./ressources/font.png    
+./tekgui    
+./gui.ini    
+Write `font=../ressources/font.png`
+
 >If you haven't done it yet, please, refer to the "WIDGETS" page. It explains everything you have to know about the widgets you can create.
 
 You can define as many widgets as you want in this file. Just be careful: they are displayed in the reversed ASCII order so, depending on their names (the scope name), some widgets can be displayed before some others, causing them to be invisible.    
@@ -51,6 +63,8 @@ Color=00FFFF
 Action="action_exit" 
 
 #### FOURTH STEP: CREATE YOUR PROGRAMM
+
+###### Main
 
 You will need a 'main' to do so.    
 Here's an exemple:
@@ -73,4 +87,6 @@ Here's an exemple:
         my_putstr("Usage: ./tekgui <file.ini>\n");
       return (0);
     }
+
+###### Makefile
 
