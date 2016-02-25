@@ -67,26 +67,15 @@ Action="action_exit"
 ###### Main
 
 You will need a 'main' to do so.    
-Here's an exemple:
-
-    int		main(int ac, char **av)
-    {
-      t_data	my_data;
-    
-      if (ac == 2)
-        {
-          if (create_environnment(&my_data, av[1]))
-        	return (0);
-          bunny_set_key_response(&key_listener);
-          bunny_set_click_response(&click_listener);
-          bunny_set_loop_main_function(&main_loop);
-          bunny_loop(my_data.win, 60, &my_data);
-          free_environnment(&my_data);
-        }
-      else
-        my_putstr("Usage: ./tekgui <file.ini>\n");
-      return (0);
-    }
+There's an example on the github.    
+But if you want to write yours, you will **need** those functions:    
+- int create_environnment(t_data *, char *ini_file);    
+- t_bunny_response bunny_set_click_response(t_bunny_click click);    
+- void bunny_set_loop_main_function(t_bunny_loop loop);    
+- t_bunny_response bunny_loop(t_bunny_window *win, uint8_t freq, void *data);    
+- void free_environnment(t_data *);    
+The function void bunny_set_key_response(t_bunny_key key) is here to allow you to quit the programm by pressing the escape key.    
+For more informations, feel free to read the doc about the liblapin here: <https://intra.epitech.eu/e-learning/#!/semester-1/B1-Infographie/cours-LibLapin-&-Documentation/Manuel> .
 
 ###### Makefile
 
@@ -96,4 +85,8 @@ This github also contains the headers you will need in the directory named 'incl
 
 #### FIFTH STEP: LAUNCH YOUR PROGRAM
 
-`./tekgui gui.ini`
+`./tekgui gui.ini`    
+
+
+
+>Note: Actually, there's all you need on this github to launch a functionnal programm. :)
