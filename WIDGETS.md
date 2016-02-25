@@ -4,7 +4,7 @@ There are several widgets which can be used in this library.
 
 They are divided in "Types" which share common properties (like size, position, etc ...).    
 But each type also has its own specifications.    
->Be careful and do **not** forget one of those properties (common and types-related) or it will **not** work.
+>Be careful and do **not** forget one of those properties (common and types-related) or it will **not** work. You also have to respect uppercase and lowercase.
 
 #### TYPES
 
@@ -14,6 +14,7 @@ There are three types: Window, Button and Checkbox.
 
 | Property | Description |
 | -------- | ----------- |
+| Type | do **not** forget it. It can be Window, Button or Checkbox. |
 | Size | it takes width and height. |
 | Position | it takes x and y of the top left corner. |
 | Content | it's the text you want to display. (Note that Checkbox **doesn't** have a "Content" field). |
