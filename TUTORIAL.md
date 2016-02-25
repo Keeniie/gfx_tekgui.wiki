@@ -62,7 +62,7 @@ BG_color=444444
 Color=00FFFF    
 Action="action_exit" 
 
-#### FOURTH STEP: CREATE YOUR PROGRAMM
+#### FOURTH STEP: CREATE YOUR PROGRAM
 
 ###### Main
 
