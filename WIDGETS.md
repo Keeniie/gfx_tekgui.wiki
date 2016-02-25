@@ -3,7 +3,8 @@
 There are several widgets which can be used in this library.
 
 They are divided in "Types" which share common properties (like size, position, etc ...).    
-But each type also has its own specifications.
+But each type also has its own specifications.    
+Be careful and do **not** forget one of those properties (common and types-related) or it will **not** work.
 
 #### TYPES
 
