@@ -33,7 +33,7 @@ Then, edit it.
 #### THIRD STEP: CONFIGURE YOUR GUI
 
 The first thing to add, at the top of the file, is the relative path to the image you will use to display text.    
-With the library comes a 'font.png'. You can use it freely.    
+With the library comes a 'font.png' (you can find it in the 'Code' part of this github). You can use it freely.    
 `font=path`
 
 Here's some examples:    
@@ -91,7 +91,8 @@ Here's an exemple:
 ###### Makefile
 
 If you don't want to bother, just take the Makefile existing on this github.    
-It works.
+It works.    
+This github also contains the headers you will need in the directory named 'include'.    
 
 #### FIFTH STEP: LAUNCH YOUR PROGRAM
 
