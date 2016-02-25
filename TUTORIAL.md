@@ -8,7 +8,7 @@ But it needs a ini-file in which is described the interface you want to create.
 You have to define the maximum of RAM which can be used to load and use your gui.   
 To do so, if it doesn't exist already, create a file 'configuration.ini' in the same directory of the executable you will launch later.    
 Then, on the first line of this file, write: `max_ram=x`, x being the quantity in bytes you want to allow for your programm.    
-For exemple, if you want to use 10Mo, just write `max_ram=10`
+For exemple, if you want to use 10Mo, just write `max_ram=10000`
 
 #### SECOND STEP: CREATE YOUR .INI FILE
 
@@ -28,4 +28,7 @@ Then, edit it.
 
 #### THIRD STEP: CONFIGURE YOUR GUI
 
-If you haven't done it yet, please, refer to the "WIDGETS" page. It explains everything you have to know about the widgets you can create.
+>If you haven't done it yet, please, refer to the "WIDGETS" page. It explains everything you have to know about the widgets you can create.
+
+You can define as many widgets as you want in this file. Just be careful: they are displayed in the reversed ASCII order so, depending on their names (the scope name), some widgets can be displayed before some others, causing them to be invisible.    
+For exemple, if you create 'Window' and 'Button', 'Button' will be displayed **above** 'Window'. But if you create 'Window' and 'button', 'button' will be displayed **below** 'Window'.
