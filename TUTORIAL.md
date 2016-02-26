@@ -48,6 +48,9 @@ Here's some examples:
 ```
 Write `font=../ressources/font.png`
 
+Below the font, you can add one music (.ogg format are the best).    
+You need to write the path the same way you did for the font.    
+
 >If you haven't done it yet, please, refer to the "WIDGETS" page. It explains everything you have to know about the widgets you can create.
 
 You can define as many widgets as you want in this file. Just be careful: they are displayed in the reversed ASCII order so, depending on their names (the scope name), some widgets can be displayed before some others, causing them to be invisible.    
