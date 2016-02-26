@@ -46,9 +46,10 @@ There are four types: Window, Button, Checkbox and Textbox.
 | Label | it's the text you want to display next to the checkbox. |
 | Frame_color | it's the color (in hexadecimal-format) of the frame. |
 | Cross_color | it's the color (in hexadecimal-format) of the cross when you check the box. |
+| Action | there's only one action for the checkbox: "let_it_go". It makes snow appear on the entire window." |
 
 #### TEXTBOX PROPERTIES
 
 | Property | Description |
 | -------- | ----------- |
-| Text | it's the text you want to display at first. If you type something on the keyboard, it will automatically be added to that. You can write every characters existing in the ASCII table (including backspace and carriage return). If you reach the end of the textbox, you won't be able to type anymore. |
+| Text | it's the text you want to display at first. If you click on the textbox and type something on the keyboard, it will automatically be added to that. You can write every characters existing in the ASCII table (including backspace and carriage return). If you reach the end of the textbox, you won't be able to type anymore. |
