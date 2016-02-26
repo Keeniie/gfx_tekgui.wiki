@@ -46,7 +46,7 @@ There are four types: Window, Button, Checkbox and Textbox.
 | Label | it's the text you want to display next to the checkbox. |
 | Frame_color | it's the color (in hexadecimal-format) of the frame. |
 | Cross_color | it's the color (in hexadecimal-format) of the cross when you check the box. |
-| Action | there's only one action for the checkbox: "let_it_go". It makes snow appear on the entire window." |
+| Action | there's two actions for the checkbox: "let_it_go" (which makes snow appear on the entire window) and "action_reverse_bg". The last one allows you to switch the background of every widget existing on the screen, i.e. switching between color-type background and image-type background (you **must** have declared both colors and image background if you want it to work). |
 
 #### TEXTBOX PROPERTIES
 
