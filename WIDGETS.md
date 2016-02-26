@@ -40,7 +40,7 @@ There are four types: Window, Button, Checkbox and Textbox.
 | -------- | ----------- |
 | Desc | Buttons are here to allow you to interact with your program. They are assigned to an action which is executed when you click on the button. |
 | Action | it's the name of the action you want to execute if the button is pressed. The action must exist in the library, or it will result in an error and the loading of the gui won't be completed. |
-| List of actions | Here's the list of available actions : "action_exit", "action_stay". |
+| List of actions | Here's the list of available actions : "action_exit" (exit the program - it has the same effect of the red cross of the window), "action_stay" (well ... it does nothing) , "action_play_music" (it plays - and stops - the music you may have loaded). |
 
 #### CHECKBOX PROPERTIES
 
@@ -49,7 +49,7 @@ There are four types: Window, Button, Checkbox and Textbox.
 | Label | it's the text you want to display next to the checkbox. |
 | Frame_color | it's the color (in hexadecimal-format) of the frame. |
 | Cross_color | it's the color (in hexadecimal-format) of the cross when you check the box. |
-| Action | there's two actions for the checkbox: "let_it_go" (which makes snow appear on the entire window) and "action_reverse_bg". The last one allows you to switch the background of every widget existing on the screen, i.e. switching between color-type background and image-type background (you **must** have declared both colors and image background if you want it to work). You can use "action_reverse_bg" for buttons too. |
+| Action | there's two actions for the checkbox: "let_it_go" (which makes snow appear on the entire window) and "action_reverse_bg". The last one allows you to switch the background of every widget existing on the screen, i.e. switching between color-type background and image-type background (you **must** have declared both colors and image background if you want it to work). You can also use both actions with buttons. |
 
 #### TEXTBOX PROPERTIES
 
