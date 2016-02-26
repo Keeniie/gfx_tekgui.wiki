@@ -57,3 +57,4 @@ There are four types: Window, Button, Checkbox and Textbox.
 | -------- | ----------- |
 | Desc | If you click on the textbox and type something on the keyboard, it will automatically be added to that. You can write every characters existing in the ASCII table (including backspace and carriage return). If you reach the end of the textbox, you won't be able to type anymore.|
 | Text | it's the text you want to display at first.  |
+| Focus_color | it's the color of the frame when the textbox is focused. It allows you to see in which textbox you're writing (if you have several textboxes). |
