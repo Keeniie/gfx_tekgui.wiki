@@ -15,12 +15,13 @@ There are four types: Window, Button, Checkbox and Textbox.
 | Property | Description |
 | -------- | ----------- |
 | Type | do **not** forget it. It can be Window, Button, Checkbox, Textbox. |
-| Size | it takes width and height. |
-| Position | it takes x and y of the top left corner. |
-| Content | it's the text you want to display. (Note that Checkbox and Textbox **don't** have a "Content" field). |
+| Size | it takes width and height. Exemple: if you want a 160*50-button, size will be `Size=160*50` . |
+| Position | it takes x and y of the top left corner. Same format as the size. |
+| Content | it's the text you want to display. (Note that Checkbox and Textbox have their own content field - see below for details). |
 | BG_type | it can be either "Color" or "Image". |
 | BG_image | if you have picked "Image": it's the address of the image you want to load (cannot be an URL). |
-| BG_color | if you have picked "Color": it's the color in hexadecimal-format. (exemple: white is FFFFFF). |
+| BG_color | if you have picked "Color": it's the color in hexadecimal-format without the _#_. (exemple: white is FFFFFF). |
+| Note | Even if you have picked Color-type or Image-type, you can define both BG_image and BG_color, but the displayed one will be according to the type. |
 | Color | it's the color (in hexadecimal-format) of the content. |
 
 >Be careful: Colors must be written in uppercase. You can use [this](http://www.yellowpipe.com/yis/tools/hex-to-rgb/color-converter.php) to find the hexadecimal-format of the color you want.
